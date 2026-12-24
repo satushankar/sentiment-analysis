@@ -78,3 +78,4 @@ The first cell downloads the data. Section 8 (the LLM comparison) is optional an
 1. **Sentiment Analysis** (this one): text, supervised
 2. [Online Shoppers Intention](https://github.com/satushankar/online-shoppers-intention): tabular, supervised, imbalanced classes
 3. [Customer Segmentation](https://github.com/satushankar/customer-segmentation): unsupervised, K-Means
+4. [Digit Recognition](https://github.com/satushankar/digit-recognition): computer vision, deep learning, CNN
