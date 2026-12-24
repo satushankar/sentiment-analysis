@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1120"/><stop offset="1" stop-color="#1e293b"/></linearGradient>
+<radialGradient id="glow" cx="0.85" cy="0.2" r="0.6"><stop offset="0" stop-color="#a78bfa" stop-opacity="0.22"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="420" rx="20" fill="url(#bg)"/>
+<rect width="1200" height="420" rx="20" fill="url(#glow)"/>
+<text x="48" y="70" font-size="14" font-weight="700" letter-spacing="2.5" fill="#a78bfa">ML PROJECT 01 · NLP · SUPERVISED</text>
+<text x="46" y="134" font-size="50" font-weight="800" fill="#f8fafc">Sentiment Analysis</text>
+<text x="48" y="178" font-size="22" fill="#cbd5e1">Is a short review positive or negative?</text>
+<text x="48" y="232" font-size="13" font-weight="600" letter-spacing="1.5" fill="#64748b">PIPELINE</text>
+<rect x="48" y="248" width="132" height="58" rx="12" fill="#1e293b" stroke="#a78bfa" stroke-opacity="0.55"/>
+<text x="114.0" y="283" text-anchor="middle" font-size="15" font-weight="600" fill="#e2e8f0">3,000 reviews</text>
+<path d="M184 277.0 h12" stroke="#a78bfa" stroke-width="2"/>
+<path d="M196 272.0 l7 5 l-7 5 z" fill="#a78bfa"/>
+<rect x="202" y="248" width="132" height="58" rx="12" fill="#1e293b" stroke="#a78bfa" stroke-opacity="0.55"/>
+<text x="268.0" y="283" text-anchor="middle" font-size="15" font-weight="600" fill="#e2e8f0">TF-IDF</text>
+<path d="M338 277.0 h12" stroke="#a78bfa" stroke-width="2"/>
+<path d="M350 272.0 l7 5 l-7 5 z" fill="#a78bfa"/>
+<rect x="356" y="248" width="132" height="58" rx="12" fill="#1e293b" stroke="#a78bfa" stroke-opacity="0.55"/>
+<text x="422.0" y="283" text-anchor="middle" font-size="15" font-weight="600" fill="#e2e8f0">Logistic Reg.</text>
+<path d="M492 277.0 h12" stroke="#a78bfa" stroke-width="2"/>
+<path d="M504 272.0 l7 5 l-7 5 z" fill="#a78bfa"/>
+<rect x="510" y="248" width="132" height="58" rx="12" fill="#1e293b" stroke="#a78bfa" stroke-opacity="0.55"/>
+<text x="576.0" y="283" text-anchor="middle" font-size="15" font-weight="600" fill="#e2e8f0">Evaluate</text>
+<path d="M646 277.0 h12" stroke="#a78bfa" stroke-width="2"/>
+<path d="M658 272.0 l7 5 l-7 5 z" fill="#a78bfa"/>
+<rect x="664" y="248" width="132" height="58" rx="12" fill="#1e293b" stroke="#a78bfa" stroke-opacity="0.55"/>
+<text x="730.0" y="283" text-anchor="middle" font-size="15" font-weight="600" fill="#e2e8f0">Compare LLM</text>
+<text x="48" y="372" font-size="15" fill="#94a3b8">Python · pandas · scikit-learn · matplotlib · Jupyter</text>
+<rect x="844" y="48" width="316" height="324" rx="18" fill="#0f172a" fill-opacity="0.65" stroke="#334155"/>
+<rect x="868" y="82" width="238.39999999999998" height="34" rx="17" fill="#34d399" fill-opacity="0.14" stroke="#34d399" stroke-opacity="0.6"/>
+<text x="884" y="104" font-size="14" fill="#e2e8f0">This phone is amazing!</text>
+<text x="1084.4" y="105" font-size="17" font-weight="700" fill="#34d399">+</text>
+<rect x="930.4" y="128" width="205.6" height="34" rx="17" fill="#f87171" fill-opacity="0.14" stroke="#f87171" stroke-opacity="0.6"/>
+<text x="946.4" y="150" font-size="14" fill="#e2e8f0">Never coming back.</text>
+<text x="1114.0" y="151" font-size="17" font-weight="700" fill="#f87171">−</text>
+<rect x="868" y="174" width="213.79999999999998" height="34" rx="17" fill="#34d399" fill-opacity="0.14" stroke="#34d399" stroke-opacity="0.6"/>
+<text x="884" y="196" font-size="14" fill="#e2e8f0">Loved every minute.</text>
+<text x="1059.8" y="197" font-size="17" font-weight="700" fill="#34d399">+</text>
+<rect x="889.4" y="220" width="246.6" height="34" rx="17" fill="#f87171" fill-opacity="0.14" stroke="#f87171" stroke-opacity="0.6"/>
+<text x="905.4" y="242" font-size="14" fill="#e2e8f0">The movie was not good.</text>
+<text x="1114.0" y="243" font-size="17" font-weight="700" fill="#f87171">−</text>
+<text x="868" y="330" font-size="34" font-weight="800" fill="#a78bfa">81.8%</text>
+<text x="868" y="355" font-size="14" fill="#94a3b8">accuracy on 600 unseen reviews</text>
+</svg>
